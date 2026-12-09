@@ -1,6 +1,6 @@
 # Shows, enriched
 
-35 shows. `*` after a count means the setlist is from that exact night.
+34 shows. `*` after a count means the setlist is from that exact night.
 
 ## Jade LeMac
 **2025-05-06** · The Echo · confidence medium
@@ -501,16 +501,19 @@ _No setlist exists for the Fonda night (setlist.fm lists nothing between Treefor
 **Still missing:** No set times or room/stage assignments published anywhere reachable (DICE pages 403 or past-event removed).; No recap, review, photos or attendance for 2026; Subculture's blog feed has no post after Dec 2025.; Age restriction not found.; Who played live vs. DJ, and identity of secret guests, not found.; The other ~24 of the advertised '40+' artists are not named in any source found.; Exact ticket price only from a search summary of the DICE promoter page.
 
 ## Sarah de Warren
-**2026-07-11** · Globe Theatre · confidence low
+**2026-07-11** · Globe Theatre · confidence medium
 
-**Check:** Confirmed by Praveen: a Code Red night, July 11, 2026 at the Globe Theatre. Code Red bills its lineups as TBA, which is why no public listing names her.
+**Check:** Confirmed by Praveen from the ticket: a Code Red night, July 11, 2026 at the Globe Theatre. Code Red bills its lineups as TBA, which is why no public listing names her.
 
 **Lineup**
-- Sarah de Warren (headliner) — LA-based (per Bandsintown) singer-songwriter/DJ-producer signed to Black Hole Recordings, plays trance/techno-leaning club sets. Appearance on this date unverified.
+- Sarah de Warren (headliner) — Code Red headliner; the night was billed with the lineup as TBA.
 
 **Setlist:** none found
 
-**Still missing:** Could not confirm the show happened on 2026-07-11 or at the Globe Theatre; no listing of any kind found.; Support acts, set times, doors, age limit, price all unknown.; No setlist/tracklist.; No facts for the stub because the night itself could not be verified.
+**Facts**
+- Code Red parties are billed with the lineup as TBA. This one turned out to be Sarah de Warren.
+
+**Still missing:** No setlist or support acts found; Code Red lineups are not published.
 
 ## Electric Feels
 **2026-08-15** · Neumos · confidence high
@@ -944,7 +947,7 @@ Encore:
 ## It's Murph
 **2026-10-17** · Shrine Expo Hall (Shrine Auditorium and Expo Hall) · confidence medium
 
-**Check:** JamBase, Shazam/Apple Music, AXS (event 1496233), Gametime and Superfan list it's murph with Tobiahs and Close Friends Only at Shrine Auditorium & Expo Hall (Expo Hall room) on Saturday Oct 17, 2026. Some listings carry Oct 18 dates: Songkick has a separate event ID 43316321 dated Sun Oct 18, plus Bandsintown, Music of Our Desire and CurationsLA (slugs ending 20261018). These are most likely UTC-date artifacts of a late Saturday show, but a second added night on Oct 18 cannot be ruled out; one aggregator summary called it an added second night. No primary source (artist or promoter post) was fetched to settle this. If the ticket was for Oct 18, update the record.
+**Check:** Confirmed by Praveen: Saturday Oct 17, 2026. Listings showing Oct 18 are a timezone artifact.
 
 **Lineup**
 - it's murph (headliner)
@@ -961,7 +964,7 @@ Encore:
 - Billed by the venue listing as 'its murph takes over the Shrine Expo Hall for his biggest LA headline show yet'.
 - Murphy started producing in high school after seeing Porter Robinson, then kept developing while at USC; he has played Coachella and Bonnaroo.
 
-**Still missing:** Not resolved whether there was a second night on Oct 18 or the Oct 18 listings are timezone artifacts.; No set times.; No setlist or tracklist, recap, review or photos.; Sell-out status unknown; face-value prices not confirmed.; Whether the portfolio owner attended is unconfirmed.
+**Still missing:** No set times.; No setlist or tracklist, recap, review or photos.; Sell-out status unknown; face-value prices not confirmed.; Whether the portfolio owner attended is unconfirmed.
 
 ## Logic & G-Eazy: The Endless Summer Tour Part II
 **2026-10-21** · YouTube Theater · confidence medium
@@ -1239,27 +1242,6 @@ Encore:
 - Ninajirachi also played Coachella 2026 and festival sets at Lollapalooza, Portola (Sept 27) and All Things Go DC (Sept 25) during this album cycle.
 
 **Still missing:** No set times. At Brooklyn Steel (Oct 3), doors were 7:30, Ninajirachi went on at 9:50 and ended at 11:15, a rough guide only.; Face-value price and sold-out status not found. AXS returned 403.; The 18+ policy is stated by Scenestar and AXS/Vivid for the added shows. No venue page was checked directly.; No exact-date setlist possible yet (future show).
-
-## Memphis LK — Minty Boi Presents
-**2026-11-19** · El Cid · confidence medium
-
-**Check:** Upcoming. DICE event 'Minty Boi Presents: Memphis LK in Los Angeles', Thursday Nov 19, 2026 at El Cid, 4212 W Sunset Blvd (Silver Lake), presented by Minty Boi. Discotech and Music of Our Desire also list this date and venue. It is part of a short North America run. EventWorld lists Babys All Right, Brooklyn on Nov 12 and The Drake Underground, Toronto, among five upcoming dates.
-
-**Lineup**
-- Memphis LK (headliner) — Melbourne electronic artist. Her live sets combine DJing with live vocals and saxophone (Discotech description).
-- Clover Cashelle (support) — Listed on Discotech alongside Memphis LK without a role. Likely a local support DJ. No bio or links found.
-
-**Setlist:** none found
-
-**Facts**
-- This is an intimate, 18+ late-night club show at El Cid in Silver Lake, presented by Minty Boi, on a short North American run, a week after Brooklyn's Babys All Right.
-- In January 2026 she supported Sofi Tukker and The Veronicas at AO Live (John Cain Arena, Melbourne) to a crowd of about 10,000.
-- She was a triple j Mix Up resident in April 2026. Her live sets mix DJing with her own vocals and saxophone.
-- Minty Boi is a Los Angeles independent promoter that regularly books El Cid as well as The Echo and The Vermont Hollywood; past 'Minty Boi Presents' bills include Sylvan Esso (DJ set), Actress and Brothertiger.
-- Memphis LK (Memphis Lillian Fairfax Kelly, b. 1993, Melbourne) has released the EPs 1 (2021), Too Much Fun (2023), True Love and Its Consequences (2023) and Say (2024); earlier in 2026 she played AO Live at John Cain Arena supporting Sofi Tukker and The Veronicas, and she played Overtone Festival (Gold Coast) on 2 Oct 2026.
-- The event page credits a sold-out Australian warehouse tour and a sold-out debut 'True Love Rave' tour.
-
-**Still missing:** No live setlist or tracklist exists for any 2026 Memphis LK show.; Clover Cashelle: role, bio and genre not found. A web search returns nothing for the name.; Doors time conflicts (9 vs 10 PM). Price is only from the DICE snippet ($26.96, an aggregator figure). DICE returned 403.; Whether this is her first North American tour is not confirmed.; No press coverage of this show or tour.
 
 ## Afrojack Presents: CONTROL
 **2026-11-27** · Shrine Auditorium and Expo Hall (Shrine Expo Hall) · confidence medium

@@ -433,19 +433,6 @@ window.SHOWS = [
     "unconfirmed": false
   },
   {
-    "date": "2026-11-19",
-    "end": null,
-    "event": "Memphis LK — Minty Boi Presents",
-    "artists": [
-      "Memphis LK",
-      "Clover Cashelle"
-    ],
-    "venue": "El Cid",
-    "city": "Los Angeles",
-    "status": "upcoming",
-    "unconfirmed": false
-  },
-  {
     "date": "2026-11-27",
     "end": null,
     "event": "Afrojack Presents: CONTROL",

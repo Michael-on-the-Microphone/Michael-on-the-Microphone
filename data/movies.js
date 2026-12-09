@@ -911,5 +911,12 @@ window.MOVIES = [
     "where": "Regal LA Live",
     "format": null,
     "note": "David Leitch. Opening day"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "Club Kid",
+    "where": "Regal LA Live",
+    "format": null,
+    "note": "Jordan Firstman. A24"
   }
 ];
